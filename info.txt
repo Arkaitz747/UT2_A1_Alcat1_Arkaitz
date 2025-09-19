@@ -1,3 +1,3 @@
 Nombre: Arkaitz
 Apellidos: Alcat Trinidad
-Hobbies: Ver series, jugar videojuegos y estar en el sofa
+Módulos: Redes Locales y APW
